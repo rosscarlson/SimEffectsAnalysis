@@ -58,13 +58,7 @@ release workflow.
   `ProductPort8000` moves it once); overlays unticked at first (`ProductUnticked`, once). Also brought 4.18.9's tracks.
 - **Decisions:** same program renamed, self-contained, modules beside it; virtual webcam left out (registered under
   Daisy's App's name and CLSID: two installs would break each other); settings `%APPDATA%\SimEffectsAnalysis`.
-- **0.3.2** (asked 2026-11-19): YouTube's client boxes gone (Core `YouTube.OwnClientOffered`: a product with the
-  app's client uses only it); `YOUTUBE_CLIENT` set here from Daisy's App's installed exe's `YouTubeClient` metadata.
-- **0.3.3** (asked 2026-11-20): Recording's game-only sound (Video `ProcessAudio`, Windows' process loopback; tested:
-  activation and an audio track, not with Forza); Recording's game first (Core `ScreenRecordings.Game` from
-  SimEffects' profile, `GamingSettings.ProductGame`), `Hide` Performance / Cameras / Notes; Settings' `Title=A+B`
-  joined cards (Accounts, General); Shortcuts a card, none set (`ProductGameSet` cleared the defaults once).
-  The user saw YouTube's OAuth boxes in my test screenshot: local builds have no `YOUTUBE_CLIENT`; releases do.
+- **0.3.2–0.3.3:** YouTube's client boxes gone in releases (`YOUTUBE_CLIENT`); Recording's game-only sound, game first; `Title=A+B` cards.
 - **0.4.0** (asked 2026-11-20): `Hide` `SimEffects/Analysis/Sessions` (Analysis' `UploadsView`: Race Videos, the
   account, Uploads with right-click Retry; `SessionsView` still made, not shown, to list and share; `SessionShares.Auto`
   forced on from the first run of it, `ShareQueue` waits for a sign-in); Settings without `SimEffects/Analysis`,
