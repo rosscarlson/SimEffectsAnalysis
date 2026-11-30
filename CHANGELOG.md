@@ -5,6 +5,22 @@ from Daisy's App's source at the commit in `daisysapp.ref`. Changes not released
 the version when it's released. 0.2.0 and 0.2.1 were released from Daisy's App's repository (tags `sea-v0.2.0`,
 `sea-v0.2.1`).
 
+## 0.6.0
+
+- **Track Manager** (new: the icon on the Uploads card): Forza Horizon 4's and 5's tracks in two sides. **To Drive**
+  lists the tracks not confirmed yet, the ones you've raced on at the top: pick one, drive it, then **Confirm**.
+  **Done** lists the tracks confirmed, renamed or added, and when; **Undo** puts one back. **Last Race** shows the last
+  race's track, which can be renamed until the next race. A race on none of the app's tracks is now kept, and the app
+  asks for its name (a sound, a notification, the Track Manager opened behind the game). **Export** saves your changes
+  to send to the developer, and **Import** reads someone else's.
+- Forza Horizon 6: all 83 tracks recognised by the road the race drove, so tracks sharing a grid are told apart
+  (The Goliath, Mt. Haruna, Nukabira Trail, Taiyaki Scramble, City Docks, Shimanoyama Sprint, Norikura Skyline,
+  Shirakawa Circuit and more); races kept under a wrong track are moved onto the right one. A lap race keeps its whole
+  laps whatever the event's number of laps.
+- Forza Horizon 5: the starts and laps of over 25 more tracks, and races at events entered at one marker (Estadio
+  Circuit and Estadio Cross Country) go on the one starting nearest.
+- A race is kept through a car reset (The Gauntlet was dropped at its first reset).
+
 ## 0.5.0
 
 - Race times match the game's results screen to the millisecond (sprints and a circuit's last lap were up to 0.17 s

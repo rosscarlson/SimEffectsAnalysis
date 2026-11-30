@@ -78,5 +78,7 @@ release workflow.
   sent; one shared then left is taken off). Built and looked at: same layout (4.20.0's Recordings not shown).
 - **0.5.0** (asked 2026-11-25): Daisy's App 4.21.15 (40c67c9): track ids and FH6 tracks (4.21.3–4.21.15), exact
   race times (4.21.2, 4.21.10), YouTube upload limits (4.20.3), Record overlays (4.21.11). Built and looked at: same layout.
+- **0.6.0** (asked 2026-11-30): Daisy's App 4.26.3 (4ea52a7): Track Manager on the Uploads card (To Drive / Done),
+  FH6 tracks by road, FH5 starts, car resets kept. Built and looked at (SeaTest, UIA): Track Manager opens, same layout.
 - **Offered:** copying Daisy's App's laps over; code signing (Azure Trusted
   Signing) for the SmartScreen warning. Not tried yet: an update from an installed copy (0.2.1 → 0.3.0, through the bridge).
