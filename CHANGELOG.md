@@ -5,6 +5,14 @@ from Daisy's App's source at the commit in `daisysapp.ref`. Changes not released
 the version when it's released. 0.2.0 and 0.2.1 were released from Daisy's App's repository (tags `sea-v0.2.0`,
 `sea-v0.2.1`).
 
+## 0.6.1
+
+- The Analysis tab is now **Sessions**, and the Recording tab's options are on it: **Video Recording** has App,
+  Display or Region, the program, quality and aspect ratio (drop-downs wide enough for Forza Horizon), Record, Browse
+  and Settings, then Record each race. There's no Recording tab.
+- **Sign In** to YouTube beside Upload to YouTube until you're signed in.
+- **Delete after upload** (was "Keep the video file", ticked the other way) and **Delete Incomplete Sessions**.
+
 ## 0.6.0
 
 - **Track Manager** (new: the icon on the Uploads card): Forza Horizon 4's and 5's tracks in two sides. **To Drive**
