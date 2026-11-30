@@ -5,6 +5,11 @@ from Daisy's App's source at the commit in `daisysapp.ref`. Changes not released
 the version when it's released. 0.2.0 and 0.2.1 were released from Daisy's App's repository (tags `sea-v0.2.0`,
 `sea-v0.2.1`).
 
+## 0.6.3
+
+- Settings → Accounts: **Forza Leader Boards** (was ForzaLeaderBoard); signed in, it shows who you're signed in as and
+  **Sign Out** only.
+
 ## 0.6.2
 
 - **Sessions** shows only Uploads (with the Track Manager); the ForzaLeaderBoard account is in Settings.

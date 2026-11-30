@@ -79,5 +79,9 @@ release workflow.
 - **0.6.2** (asked 2026-11-30): Daisy's App 4.26.5 (3dc65c4): Sessions only Uploads (account card gone); Video
   Recording's options on Settings' Recording card, renamed (Core `ScreenRecordings.ModuleOptions`); Settings one row of
   two stacked columns (`product.json`). Built and looked at (SeaTest): Sessions, Settings top and bottom.
+- **0.6.3** (asked 2026-11-30): Daisy's App 4.26.6 (8693c8d): account card "Forza Leader Boards", signed in only Sign Out.
+  Sessions from Daisy's App: logs are shared (`%LOCALAPPDATA%\DaisysApp\ForzaSessions`); the list is the lap store, so
+  copy `Analysis{Laps,Races,Incomplete}.jsonl` + `AnalysisVideos.json` from `%APPDATA%\DaisysApp` to
+  `%APPDATA%\SimEffectsAnalysis` (not AnalysisShares.json: its Auto/AutoSince would share old ones).
 - **Offered:** copying Daisy's App's laps over; code signing (Azure Trusted
   Signing) for the SmartScreen warning. Not tried yet: an update from an installed copy (0.2.1 → 0.3.0, through the bridge).
