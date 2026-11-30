@@ -5,6 +5,14 @@ from Daisy's App's source at the commit in `daisysapp.ref`. Changes not released
 the version when it's released. 0.2.0 and 0.2.1 were released from Daisy's App's repository (tags `sea-v0.2.0`,
 `sea-v0.2.1`).
 
+## 0.6.2
+
+- **Sessions** shows only Uploads (with the Track Manager); the ForzaLeaderBoard account is in Settings.
+- Settings' **Video Recording** card (was Recording) has every recording option: App, Display or Region, the program,
+  quality and aspect ratio, Record and Browse, Record each race, Upload to YouTube, Delete after upload and Delete
+  Incomplete Sessions, then where and how it records.
+- Settings in two columns, each with its cards one under another (Shortcuts and Files in the right one).
+
 ## 0.6.1
 
 - The Analysis tab is now **Sessions**, and the Recording tab's options are on it: **Video Recording** has App,

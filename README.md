@@ -13,9 +13,9 @@ releases. The installer isn't code-signed yet, so Windows may warn that it isn't
 
 | Tab | What it is (in Daisy's App) |
 |---|---|
-| **Sessions** | SimEffects → Analysis (`UploadsView`): Video Recording (Video → Recording's Record options, since 0.6.1: no Recording tab; each race recorded, uploaded to YouTube), the ForzaLeaderBoard account, Uploads, the Track Manager |
+| **Sessions** | SimEffects → Analysis (`UploadsView`): Uploads and the Track Manager (since 0.6.2; no Recording tab since 0.6.1: its options are Settings' Video Recording card) |
 | **Overlays** | SimEffects → Overlays: Inputs, Dash and Analysis' blocks over the game (each unticked at first) |
-| **Settings** | one page: Startup and System Tray, Updates; the ForzaLeaderBoard account (asked for on the first run), Appearance, Notifications, Language; Recording, Analysis, YouTube, Forza Horizon Settings (UDP port 8000…); Shortcuts; Files |
+| **Settings** | one page: Startup and System Tray, Updates; the ForzaLeaderBoard account (asked for on the first run), Appearance, Notifications, Language; Video Recording (Record's and the race videos' options too), YouTube, Forza Horizon Settings (UDP port 8000…); Shortcuts; Files; in two columns of stacked cards |
 
 Only Forza Horizon: its SimEffects profile is always the one in use; Play / Stop and its shortcut are at the top
 right. Settings live in `%APPDATA%\SimEffectsAnalysis`, apart from Daisy's App's.

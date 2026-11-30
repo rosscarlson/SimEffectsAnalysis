@@ -84,5 +84,8 @@ release workflow.
   Recording tab (`Video/Recording` in `Hidden`, its Settings card kept); Record's options on Video Recording (`Hide`
   `Video/Recording/Record`, drop-downs 140 px); YouTube Sign In beside Upload; Delete after upload; Delete Incomplete
   Sessions; "App". Built and looked at (SeaTest, PrintWindow): Sessions and Settings.
+- **0.6.2** (asked 2026-11-30): Daisy's App 4.26.5 (3dc65c4): Sessions only Uploads (account card gone); Video
+  Recording's options on Settings' Recording card, renamed (Core `ScreenRecordings.ModuleOptions`); Settings one row of
+  two stacked columns (`product.json`). Built and looked at (SeaTest): Sessions, Settings top and bottom.
 - **Offered:** copying Daisy's App's laps over; code signing (Azure Trusted
   Signing) for the SmartScreen warning. Not tried yet: an update from an installed copy (0.2.1 → 0.3.0, through the bridge).
