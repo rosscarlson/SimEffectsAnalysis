@@ -70,20 +70,12 @@ release workflow.
   forced on from the first run of it, `ShareQueue` waits for a sign-in); Settings without `SimEffects/Analysis`,
   `General=Startup+Updates+…` first row. Uploads' rows untested with real sessions (none on PLEX; the folder is
   shared with Daisy's App, so none were made).
-- **0.4.1** (asked 2026-11-20, a friend's uploads failed at once with nothing in the log): YouTube uploads logged
-  step by step in the app's log (Core `YouTube.Upload`/`Problem`/`Token`, `RaceUploads`, `RaceVideo`, `ShareQueue`,
-  Retry); a product's modules write to its one log (Core `Log.OneLog`). Daisy's App 06ab77a. Closed 2026-11-23:
-  YouTube uploads work (the user).
-- **0.4.2** (asked 2026-11-23): Daisy's App 4.20.2 (971a45b): only whole races shared (cancelled or left ones not
-  sent; one shared then left is taken off). Built and looked at: same layout (4.20.0's Recordings not shown).
+- **0.4.1–0.4.2:** uploads logged step by step, one log (`Log.OneLog`); only whole races shared (4.20.2).
 - **0.5.0** (asked 2026-11-25): Daisy's App 4.21.15 (40c67c9): track ids and FH6 tracks (4.21.3–4.21.15), exact
   race times (4.21.2, 4.21.10), YouTube upload limits (4.20.3), Record overlays (4.21.11). Built and looked at: same layout.
 - **0.6.0** (asked 2026-11-30): Daisy's App 4.26.3 (4ea52a7): Track Manager on the Uploads card (To Drive / Done),
   FH6 tracks by road, FH5 starts, car resets kept. Built and looked at (SeaTest, UIA): Track Manager opens, same layout.
-- **0.6.1** (asked 2026-11-30): Daisy's App 4.26.4 (a958fcb): tab "Sessions" (`Tabs` `SimEffects/Analysis=Sessions`); no
-  Recording tab (`Video/Recording` in `Hidden`, its Settings card kept); Record's options on Video Recording (`Hide`
-  `Video/Recording/Record`, drop-downs 140 px); YouTube Sign In beside Upload; Delete after upload; Delete Incomplete
-  Sessions; "App". Built and looked at (SeaTest, PrintWindow): Sessions and Settings.
+- **0.6.1** (4.26.4): tab titles (`Tabs` `X/Y=Title`: "Sessions"); `Video/Recording` in `Hidden` (its Settings card kept).
 - **0.6.2** (asked 2026-11-30): Daisy's App 4.26.5 (3dc65c4): Sessions only Uploads (account card gone); Video
   Recording's options on Settings' Recording card, renamed (Core `ScreenRecordings.ModuleOptions`); Settings one row of
   two stacked columns (`product.json`). Built and looked at (SeaTest): Sessions, Settings top and bottom.
